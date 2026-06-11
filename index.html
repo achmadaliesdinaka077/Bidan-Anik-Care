@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bidan Care - Layanan Kebidanan Profesional</title>
+  <!-- Menggunakan Tailwind CSS untuk desain yang modern dan cepat -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Google untuk kesan ramah dan profesional -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- 1. NAVIGATION BAR -->
+  <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold text-emerald-600 tracking-wide">Bidan<span class="text-pink-500">Care</span></a>
+      <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+        <a href="#home" class="hover:text-emerald-600 transition">Beranda</a>
+        <a href="#layanan" class="hover:text-emerald-600 transition">Layanan</a>
+        <a href="#tentang" class="hover:text-emerald-600 transition">Tentang Kami</a>
+        <a href="#kontak" class="hover:text-emerald-600 transition">Kontak</a>
+      </div>
+      <!-- Tombol Call to Action langsung ke WA -->
+      <a href="https://wa.me/6288991908585?text=Halo%20Bidan,%20saya%20ingin%20konsultasi" target="_blank" class="bg-emerald-500 hover:bg-emerald-600 text-white px-5 py-2.5 rounded-full font-semibold shadow-md shadow-emerald-100 transition duration-300">
+        Hubungi WA
+      </a>
+    </div>
+  </nav>
+
+  <!-- 2. HERO SECTION -->
+  <section id="home" class="relative bg-gradient-to-tr from-emerald-50 via-white to-pink-50/30 py-20 lg:py-32">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6">
+        <span class="bg-pink-100 text-pink-600 px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide">Mitra Terpercaya Ibu & Anak</span>
+        <h1 class="text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight">
+          Menyambut Buah Hati dengan <span class="text-emerald-600">Aman & Penuh Kasih</span>
+        </h1>
+        <p class="text-lg text-slate-600 leading-relaxed">
+          Kami menyediakan layanan kebidanan komprehensif, mulai dari pemeriksaan kehamilan, pendampingan persalinan, hingga perawatan pasca melahirkan oleh bidan tersertifikasi dan berpengalaman.
+        </p>
+        <div class="pt-4 flex flex-wrap gap-4">
+          <a href="#layanan" class="bg-emerald-500 hover:bg-emerald-600 text-white px-8 py-3.5 rounded-full font-semibold shadow-lg shadow-emerald-200 transition duration-300">
+            Lihat Layanan
+          </a>
+          <a href="#kontak" class="bg-white border border-slate-200 hover:border-slate-300 text-slate-700 px-8 py-3.5 rounded-full font-semibold transition duration-300">
+            Jadwal Praktek
+          </a>
+        </div>
+      </div>
+      <!-- Placeholder Gambar (Bisa diganti foto klinik/bidan asli) -->
+      <div class="relative justify-self-center lg:justify-self-end">
+        <div class="w-72 h-72 md:w-96 md:h-96 rounded-full bg-gradient-to-br from-emerald-400 to-pink-400 absolute -bottom-4 -right-4 blur-2xl opacity-20"></div>
+        <img src="https://images.unsplash.com/photo-1584824486509-112e4181ff6b?auto=format&fit=crop&w=600&q=80" alt="Pelayanan Bidan" class="relative z-10 w-full max-w-md rounded-2xl shadow-2xl object-cover h-[400px]">
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. LAYANAN SECTION -->
+  <section id="layanan" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Layanan Unggulan Kami</h2>
+        <p class="text-slate-600">Kesehatan Ibu dan tumbuh kembang si kecil adalah prioritas utama kami. Kami hadir dengan fasilitas yang nyaman.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Kartu Layanan 1 -->
+        <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition duration-300">
+          <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-emerald-600 text-2xl font-bold mb-6">🤰</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Pemeriksaan Kehamilan (ANC)</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">Pemantauan rutin kesehatan ibu janin, USG dasar, konsultasi gizi, dan deteksi dini risiko kehamilan.</p>
+        </div>
+        <!-- Kartu Layanan 2 -->
+        <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition duration-300">
+          <div class="w-12 h-12 bg-pink-100 rounded-xl flex items-center justify-center text-pink-600 text-2xl font-bold mb-6">👶</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Persalinan 24 Jam</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">Proses melahirkan normal yang minim trauma (gentle birth), dipandu dengan sabar, aman, dan higienis.</p>
+        </div>
+        <!-- Kartu Layanan 3 -->
+        <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition duration-300">
+          <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 text-2xl font-bold mb-6">💉</div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Imunisasi & KB</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">Layanan imunisasi dasar bayi dan berbagai pilihan kontrasepsi (KB suntik, pil, implan, IUD) yang aman.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="jadwal" class="py-16 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <span class="bg-emerald-100 text-emerald-700 px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide">
+        Waktu Pelayanan
+      </span>
+      <h2 class="text-3xl font-bold text-slate-900 mt-3 mb-8">Jadwal Praktek Bidan</h2>
+
+      <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-100">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-emerald-500 text-white text-sm uppercase tracking-wider">
+              <th class="py-4 px-6 font-semibold">Hari</th>
+              <th class="py-4 px-6 font-semibold">Jam Buka</th>
+              <th class="py-4 px-6 font-semibold">Keterangan</th>
+            </tr>
+          </thead>
+          <tbody class="text-slate-700 divide-y divide-slate-100">
+            <tr class="hover:bg-slate-50/80 transition">
+              <td class="py-4 px-6 font-medium text-slate-900">Senin - Kamis</td>
+              <td class="py-4 px-6">07.00 - 12.00 WIB <br class="sm:hidden"> & <br class="sm:hidden"> 16.00 - 20.00 WIB</td>
+              <td class="py-4 px-6 text-sm text-emerald-600 font-medium">Praktek Rutin</td>
+            </tr>
+            <tr class="hover:bg-slate-50/80 transition">
+              <td class="py-4 px-6 font-medium text-slate-900">Jumat</td>
+              <td class="py-4 px-6">07.00 - 11.00 WIB</td>
+              <td class="py-4 px-6 text-sm text-emerald-600 font-medium">Praktek Rutin</td>
+            </tr>
+            <tr class="hover:bg-slate-50/80 transition">
+              <td class="py-4 px-6 font-medium text-slate-900">Sabtu</td>
+              <td class="py-4 px-6">08.00 - 13.00 WIB</td>
+              <td class="py-4 px-6 text-sm text-amber-600 font-medium">Hanya Janji Temu</td>
+            </tr>
+            <tr class="bg-rose-50/30">
+              <td class="py-4 px-6 font-medium text-rose-700">Minggu / Hari Besar</td>
+              <td class="py-4 px-6 text-rose-600 font-medium">Tutup</td>
+              <td class="py-4 px-6 text-sm text-rose-600 font-semibold">Kondisi Darurat (24 Jam)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="mt-6 text-sm text-slate-500 italic">
+        *Jam kerja dapat berubah sewaktu-waktu jika ada tindakan persalinan darurat. Disarankan konfirmasi via WhatsApp terlebih dahulu.
+      </p>
+    </div>
+  </section>
+  <!-- 4. TENTANG BIDAN (PROFIL) -->
+  <section id="tentang" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <img src="https://i.ibb.co.com/W4NSfDgm/IMG-20260611-112021-png.png" alt="Profil Bidan" class="rounded-2xl shadow-xl object-cover h-[450px] w-full">
+
+      </div>
+      <div class="space-y-6">
+        <h2 class="text-3xl font-bold text-slate-900">Mengenal Bidan Anda</h2>
+        <p class="text-lg font-semibold text-emerald-600">Bidan Anik Mupidah, S.Tr.,Keb.</p>
+        <p class="text-slate-600 leading-relaxed">
+          Saya percaya bahwa setiap ibu berhak mendapatkan pengalaman melahirkan yang positif, dihormati, dan aman. Dengan pengalaman lebih dari 10 tahun di dunia kebidanan, saya berkomitmen mendampingi setiap langkah perjalanan berharga Anda menuju peran baru sebagai orang tua.
+        </p>
+        <div class="grid grid-cols-2 gap-4 pt-4">
+          <div class="bg-white p-4 rounded-xl border border-slate-100">
+            <span class="block text-2xl font-bold text-slate-900">1,200+</span>
+            <span class="text-xs text-slate-500">Persalinan Sukses</span>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-100">
+            <span class="block text-2xl font-bold text-slate-900">10+ Thn</span>
+            <span class="text-xs text-slate-500">Pengalaman Klinis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. KONTAK & JADWAL -->
+  <section id="kontak" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="bg-gradient-to-br from-slate-900 to-slate-800 rounded-3xl text-white p-8 md:p-16 grid md:grid-cols-2 gap-12 shadow-xl">
+        <div class="space-y-6">
+          <h2 class="text-3xl font-bold">Hubungi Kami / Datang Langsung</h2>
+          <p class="text-slate-300">Praktik Mandiri Bidan kami siap melayani Anda. Untuk keadaan darurat persalinan, silakan langsung telepon nomor hotline kami.</p>
+
+          <div class="space-y-4 text-slate-300">
+            <p class="flex items-center gap-3">📍 <span>Jl. Pangeran Diponegoro Dkh Darat No.02/04, Darat, Gelangkulon, Kec. Sampung, Kabupaten Ponorogo, Jawa Timur</span></p>
+            <p class="flex items-center gap-3">📞 <span>Hotline 24 Jam: 0889-9190-8585</span></p>
+            <p class="flex items-center gap-3">⏰ <span>Praktek Rutin: Senin - Sabtu (07.00 - 20.00 WIB)</span></p>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed Placeholder & WA button -->
+        <div class="bg-white/10 p-6 rounded-2xl flex flex-col justify-between backdrop-blur-sm">
+          <div>
+            <h4 class="font-bold text-lg mb-2 text-pink-400">Penting Sebelum Datang:</h4>
+            <p class="text-sm text-slate-300 leading-relaxed">Disarankan untuk membuat janji temu terlebih dahulu via WhatsApp untuk mengurangi waktu antrean di Praktik Kami.</p>
+          </div>
+          <div class="pt-6">
+            <!-- Kirim pesan otomatis ke WA -->
+            <a href="https://wa.me/6288991908585?text=Halo%20Bidan,%20saya%20mau%20daftar%20pemeriksaan%20hari%20ini" target="_blank" class="block w-full text-center bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 rounded-xl transition duration-300 shadow-md">
+              Booking via WhatsApp Sekarang
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-500 text-center py-8 border-t border-slate-800">
+    <p class="text-sm">&copy; 2026 BidanCare Ponorogo. All rights reserved. Designed professionally.</p>
+  </footer>
+
+</body>
+
+</html>
